@@ -1,0 +1,50 @@
+body {
+  background: #f2f2f2;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.keyboard {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 20px;
+  background: #ddd;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+.row {
+  display: flex;
+  gap: 6px;
+}
+
+.key {
+  background: #eee;
+  padding: 14px 12px;
+  border-radius: 6px;
+  min-width: 40px;
+  text-align: center;
+  box-shadow: 0 2px #aaa;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.1s ease;
+}
+
+.key.space {
+  min-width: 250px;
+}
+
+.key.shift, .key.caps, .key.enter, .key.tab, .key.backspace {
+  min-width: 60px;
+}
+
+.key:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px #888;
+  background-color: #ccc;
+}
